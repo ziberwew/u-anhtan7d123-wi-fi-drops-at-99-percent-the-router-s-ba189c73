@@ -1,8 +1,8 @@
 # Wi-Fi drops at 99% — the router's ...
 
 [![Competition](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
-[![Rank](https://make.fun/badge/ziberwew/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/rank.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/leaderboard)
-[![Reward](https://make.fun/badge/ziberwew/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/reward.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![Rank](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/ziberwew/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/rank.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/leaderboard)
+[![Reward](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/ziberwew/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/reward.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
 
 > I dropped you at 99%; commitment issues look better with a progress bar.
 
